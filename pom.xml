@@ -5,18 +5,18 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>4.0.7</version>
+		<version>4.0.10</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>it.cnr.anac.transparency.companies</groupId>
 	<artifactId>public-sites-service</artifactId>
-	<version>0.7.6</version>
+	<version>0.8.0</version>
 	<name>public-sites-service</name>
 	<description>Servizio per fornire la lista delle amministrazioni</description>
 	<properties>
 		<java.version>25</java.version>
-		<spring-cloud.version>2025.1.1</spring-cloud.version>
-		<com.google.guava.version>33.5.0-jre</com.google.guava.version>
+		<spring-cloud.version>2025.1.5</spring-cloud.version>
+		<com.google.guava.version>33.8.0-jre</com.google.guava.version>
 		<org.mapstruct.version>1.6.3</org.mapstruct.version>
 		<jib.maven-plugin.version>3.5.1</jib.maven-plugin.version>
 		<springdoc-openapi.version>3.0.3</springdoc-openapi.version>
@@ -272,7 +272,7 @@
 				<artifactId>jib-maven-plugin</artifactId>
 				<version>${jib.maven-plugin.version}</version>
 				<configuration>
-					<from><image>eclipse-temurin:25-jre@sha256:cae3d8446a46bacddedc21492609dd2d29cfe42648e377e276b15cea9118df63</image></from>
+					<from><image>eclipse-temurin:25-jre@sha256:b70934a420ebbae2ef1ba12d641adc7be035e8038a6e06d79c4191391083d8fa</image></from>
 					<container>
 						<creationTime>USE_CURRENT_TIMESTAMP</creationTime>
 						<mainClass>it.cnr.anac.transparency.companies.PublicSitesServiceApplication</mainClass>
